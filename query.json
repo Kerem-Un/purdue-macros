@@ -1,0 +1,1 @@
+{"query": "{ diningCourtByName(name: \"COURT\") { dailyMenu(date: \"DATE\") { meals { name stations { items { item { name nutritionFacts { name value } } } } } } } }"}
